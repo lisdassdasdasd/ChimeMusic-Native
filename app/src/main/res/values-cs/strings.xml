@@ -1100,10 +1100,10 @@
     <string name="set_discord_paused_title">Zobrazit při pozastavení</string>
     <string name="set_discord_paused_on">Na • pozastavená karta zůstane až 10 minut</string>
     <string name="set_discord_paused_off">Vypnuto • karta bude vymazána, jakmile pozastavíte</string>
-    <string name="set_tg_sub">Připojte se na Telegram na @clashprojects</string>
+    <string name="set_tg_sub">Připojte se na Telegram na @chimemusic</string>
     <string name="set_discord_support">Discord podpora</string>
     <string name="set_discord_support_sub">Připojte se k naší Discord komunitě</string>
-    <string name="set_more_apps_sub">Připojte se na Telegram na @MaterialYouApp</string>
+    <string name="set_more_apps_sub">Připojte se na Telegram na @chimemusic</string>
     <string name="toast_no_browser_tg">Není dostupný žádný kompatibilní prohlížeč nebo aplikace Telegram</string>
     <string name="toast_no_browser">Není dostupný žádný kompatibilní prohlížeč</string>
     <string name="toast_no_browser_plain">Není dostupný žádný prohlížeč</string>

@@ -1098,10 +1098,10 @@
     <string name="set_discord_paused_title">To\'xtatilganda ko\'rsatish</string>
     <string name="set_discord_paused_on">Yoqilgan • Pauza qilingan karta 10 daqiqagacha ishlaydi</string>
     <string name="set_discord_paused_off">Oʻchirilgan • toʻxtatib turishingiz bilan karta tozalanadi</string>
-    <string name="set_tg_sub">Telegramda @clashprojects ga qo\'shiling</string>
+    <string name="set_tg_sub">Telegramda @chimemusic ga qo\'shiling</string>
     <string name="set_discord_support">Discord qo\'llab-quvvatlash</string>
     <string name="set_discord_support_sub">Join our Discord community</string>
-    <string name="set_more_apps_sub">Telegramda @MaterialYouApp-ga qo\'shiling</string>
+    <string name="set_more_apps_sub">Telegramda @chimemusic-ga qo\'shiling</string>
     <string name="toast_no_browser_tg">Hech qanday mos brauzer yoki Telegram ilovasi mavjud emas</string>
     <string name="toast_no_browser">Hech qanday mos brauzer mavjud emas</string>
     <string name="toast_no_browser_plain">Hech qanday brauzer mavjud emas</string>

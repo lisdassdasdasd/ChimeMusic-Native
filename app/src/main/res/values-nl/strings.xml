@@ -1098,10 +1098,10 @@
     <string name="set_discord_paused_title">Toon wanneer gepauzeerd</string>
     <string name="set_discord_paused_on">Op • een onderbroken kaart blijft tot 10 minuten staan</string>
     <string name="set_discord_paused_off">Uit • de kaart verwijdert zodra je pauzeert</string>
-    <string name="set_tg_sub">Doe mee met @clashprojects op Telegram</string>
+    <string name="set_tg_sub">Doe mee met @chimemusic op Telegram</string>
     <string name="set_discord_support">Discord Ondersteuning</string>
     <string name="set_discord_support_sub">Word lid van onze Discord gemeenschap</string>
-    <string name="set_more_apps_sub">Doe mee met @MaterialYouApp op Telegram</string>
+    <string name="set_more_apps_sub">Doe mee met @chimemusic op Telegram</string>
     <string name="toast_no_browser_tg">Geen compatibele browser of Telegram app beschikbaar</string>
     <string name="toast_no_browser">Geen compatibele browser beschikbaar</string>
     <string name="toast_no_browser_plain">Geen browser beschikbaar</string>

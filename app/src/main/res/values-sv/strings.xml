@@ -1098,10 +1098,10 @@
     <string name="set_discord_paused_title">Visa när pausad</string>
     <string name="set_discord_paused_on">På • ett Pausat kort stannar upp till 10 minuter</string>
     <string name="set_discord_paused_off">Av • kortet rensas så fort du pausar</string>
-    <string name="set_tg_sub">Gå med @clashprojects på Telegram</string>
+    <string name="set_tg_sub">Gå med @chimemusic på Telegram</string>
     <string name="set_discord_support">Discords support</string>
     <string name="set_discord_support_sub">Gå med i vår Discord-community</string>
-    <string name="set_more_apps_sub">Gå med @MaterialYouApp på Telegram</string>
+    <string name="set_more_apps_sub">Gå med @chimemusic på Telegram</string>
     <string name="toast_no_browser_tg">Ingen kompatibel webbläsare eller Telegram app är tillgänglig</string>
     <string name="toast_no_browser">Ingen kompatibel webbläsare är tillgänglig</string>
     <string name="toast_no_browser_plain">Ingen webbläsare är tillgänglig</string>

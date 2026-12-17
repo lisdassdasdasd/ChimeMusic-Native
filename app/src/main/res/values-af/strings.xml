@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="widget_name">Lastwave musiekspeler</string>
+    <string name="widget_name">ChimeMusic musiekspeler</string>
     <string name="widget_description">Kunswerk, snit besonderhede en terugspeel en kontroles vir elke media toepassing</string>
-    <string name="widget_obsidian_name">Lastwave Obsidiaan Glas</string>
+    <string name="widget_obsidian_name">ChimeMusic Obsidiaan Glas</string>
     <string name="widget_obsidian_description">Matglas obsidiaan glas musiekspeler met deurskynende diepte and kristal rim</string>
     <!-- Wave home-screen widgets -->
-    <string name="wave_widget_strip_name">Lastwave Strip • 3×1–4×1</string>
+    <string name="wave_widget_strip_name">ChimeMusic Strip • 3×1–4×1</string>
     <string name="wave_widget_strip_description">Volledige musiekspeler met laaik, vorige, speel, volgende en skuifel, verander grootte tussen 3×1 en 4×1</string>
-    <string name="wave_widget_glass_name">Lastwave Glas 2×2</string>
+    <string name="wave_widget_glass_name">ChimeMusic Glas 2×2</string>
     <string name="wave_widget_glass_description">\'n Vaste grootte glas musiekspeler met omslagkleure, vordering en terugspeel kontrole</string>
     <string name="wave_widget_circular_name">ChimeMusic Golf Sirkelvormig · 2×2</string>
     <string name="wave_widget_circular_description">-
 \'n Sirkelvormige omslaag met a golfring en vorige, speel en volgende kontrole</string>
-    <string name="wave_widget_library_name">Lastwave Biblioteek Rooster</string>
+    <string name="wave_widget_library_name">ChimeMusic Biblioteek Rooster</string>
     <string name="wave_widget_library_description">Tans spelende musiek, vier onlangse snitte en vinnige toegang; verander grootte tussen 3×2 en 4×2</string>
     <string name="wave_widget_recently_played">Onlangs gespeel</string>
     <string name="wave_widget_coming_next">Volgende</string>
@@ -37,7 +37,7 @@
     <string name="wave_widget_playlist_recent">Onlangs</string>
     <string name="wave_widget_playlist_most_played">Meesgespeelde</string>
     <string name="wave_widget_preview_title">Middernagstroom</string>
-    <string name="wave_widget_preview_artist">Lastwave Radio</string>
+    <string name="wave_widget_preview_artist">ChimeMusic Radio</string>
     <string name="wave_widget_preview_next_one">Afterglow &#183; Lumen</string>
     <string name="wave_widget_preview_next_two">Nagloed &#183; Nagmaal</string>
     <string name="wave_widget_preview_next_three">Sein blom &#183; Boog</string>
@@ -105,12 +105,12 @@
     <string name="app_icon_default">Standaard</string>
     <string name="app_icon_default_sub">Oorspronklike Elektriese Lemmetjie &amp; Obsidiaan Blougroen</string>
     <string name="app_icon_desktop">Rekenaar</string>
-    <string name="app_icon_desktop_sub">Lastwave Rekenaar Speler Uitgawe</string>
+    <string name="app_icon_desktop_sub">ChimeMusic Rekenaar Speler Uitgawe</string>
     <string name="app_icon_white">Suiwer Wit</string>
     <string name="app_icon_white_sub">Wit logo met swart lyne</string>
     <string name="app_icon_black">Obsidiaan swart</string>
     <string name="app_icon_black_sub">Swart logo met wit strype</string>
-    <string name="settings_lastwave_theme">Lastwave Kenmerk Tema</string>
+    <string name="settings_lastwave_theme">ChimeMusic Kenmerk Tema</string>
     <string name="settings_lastwave_theme_sub">Pasgemaakte logo kleurpallet • Elektriese Lemmetjie &amp; Obsidiaan Blougroen</string>
     <string name="settings_amoled">AMOLED Modus</string>
     <string name="settings_amoled_sub">Suiwer swart agtergrond (Slegs Swartmodus)</string>
@@ -1099,10 +1099,10 @@
     <string name="set_discord_paused_title">Wys wanneer onderbreek</string>
     <string name="set_discord_paused_on">Op • \'n Gestopte kaart bly vir tot 10 minute</string>
     <string name="set_discord_paused_off">Af • die kaart word skoongemaak sodra jy pouseer</string>
-    <string name="set_tg_sub">Sluit aan by @clashprojects op Telegram</string>
+    <string name="set_tg_sub">Sluit aan by @chimemusic op Telegram</string>
     <string name="set_discord_support">Discord Ondersteuning</string>
     <string name="set_discord_support_sub">Sluit aan by ons Discord-gemeenskap</string>
-    <string name="set_more_apps_sub">Sluit aan by @MaterialYouApp op Telegram</string>
+    <string name="set_more_apps_sub">Sluit aan by @chimemusic op Telegram</string>
     <string name="toast_no_browser_tg">Geen versoenbare blaaier of Telegram-toepassing is beskikbaar nie</string>
     <string name="toast_no_browser">Geen versoenbare blaaier is beskikbaar nie</string>
     <string name="toast_no_browser_plain">Geen blaaier is beskikbaar nie</string>

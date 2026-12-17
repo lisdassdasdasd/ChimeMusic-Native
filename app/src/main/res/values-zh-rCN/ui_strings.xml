@@ -127,8 +127,8 @@
     <string name="pl_choose" formatted="false">"选择一个或多个播放列表"</string>
     <string name="set_quality_hint" formatted="false">"选择此网络连接的首选音质"</string>
     <string name="player_choose_video" formatted="false">"选择视频"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"Telegram 上的 @clashprojects"</string>
-    <string name="profile_clashprojects_support" formatted="false">"ClashProjects 支持"</string>
+    <string name="profile_chimemusic_on_telegram" formatted="false">"Telegram 上的 @chimemusic"</string>
+    <string name="profile_chimemusic_support" formatted="false">"ChimeMusic 支持"</string>
     <string name="player_close_video" formatted="false">"关闭视频"</string>
     <string name="player_close_video_show_album_art" formatted="false">"关闭视频，显示专辑封面"</string>
     <string name="profile_community_and_discussions" formatted="false">"社区与讨论"</string>
@@ -193,11 +193,11 @@
     <string name="set_india" formatted="false">"印度"</string>
     <string name="player_intensity" formatted="false">"强度"</string>
     <string name="profile_join_support" formatted="false">"加入支持社区"</string>
-    <string name="set_sync_library_sub" formatted="false">"让 YouTube Music 资料库与 LastWave 保持同步"</string>
+    <string name="set_sync_library_sub" formatted="false">"让 YouTube Music 资料库与 ChimeMusic 保持同步"</string>
     <string name="player_kick_cue_value_ms">"底鼓起始点 +%1$s 毫秒"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm 仅允许通过已签名的会话提交听歌记录；不使用浏览器时，需要密码获取会话。密码仅通过 HTTPS 直接发送给 Last.fm 一次，绝不会保存。"</string>
     <string name="set_sync_retry" formatted="false">"上次同步失败，将自动重试"</string>
-    <string name="profile_lastwave_discord" formatted="false">"LastWave Discord 社区"</string>
+    <string name="profile_lastwave_discord" formatted="false">"ChimeMusic Discord 社区"</string>
     <string name="haptics_vocals_sub" formatted="false">"主唱乐句 · 300–3,200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • 可能匹配"</string>
     <string name="player_linked" formatted="false">"已关联"</string>
@@ -335,7 +335,7 @@
     <string name="addon_active_connected">已启用并连接</string>
     <string name="addon_active_connected_info">已启用并连接 · %1$s</string>
     <string name="lyrics_contribute">贡献歌词</string>
-    <string name="lyrics_contribute_on">向 LastWave Lyrics 分享应用找到的同步歌词和歌曲代码</string>
+    <string name="lyrics_contribute_on">向 ChimeMusic Lyrics 分享应用找到的同步歌词和歌曲代码</string>
     <string name="lyrics_contribute_off">不分享任何内容</string>
     <string name="jiosaavn_enabled_sub">已启用 · 使用内置 JioSaavn 备用音源</string>
     <string name="jiosaavn_disabled_sub">已关闭 · 不使用 JioSaavn</string>
@@ -350,7 +350,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; 本地数据</string>
     <string name="stats_import_hint">将 ListenBrainz 的播放记录直接导入本地统计。</string>
     <string name="stats_empty">播放一首歌，开启你的听歌记录</string>
-    <string name="stats_empty_local">在 LastWave 播放音乐，或前往「设置 -&gt; 播放记录服务 -&gt; ListenBrainz」保存播放记录。</string>
+    <string name="stats_empty_local">在 ChimeMusic 播放音乐，或前往「设置 -&gt; 播放记录服务 -&gt; ListenBrainz」保存播放记录。</string>
     <string name="stats_empty_remote">这段时间内没有带日期的播放记录。请选择「全部时间」或切换数据来源。</string>
     <string name="stats_timeline">播放时间线</string>
     <string name="stats_bar_hint">点按柱形查看数值</string>

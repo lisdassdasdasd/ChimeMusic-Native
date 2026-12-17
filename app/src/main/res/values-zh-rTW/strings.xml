@@ -1097,10 +1097,10 @@
     <string name="set_discord_paused_title">暫停時顯示</string>
     <string name="set_discord_paused_on">開啟 • 已暫停的卡片最多可停留 10 分鐘</string>
     <string name="set_discord_paused_off">關閉 • 一旦暫停，卡片就會被清除</string>
-    <string name="set_tg_sub">在 Telegram 上加入 @clashprojects</string>
+    <string name="set_tg_sub">在 Telegram 上加入 @chimemusic</string>
     <string name="set_discord_support">Discord 支持</string>
     <string name="set_discord_support_sub">加入我們的 Discord 社區</string>
-    <string name="set_more_apps_sub">在 Telegram 加入 @MaterialYouApp</string>
+    <string name="set_more_apps_sub">在 Telegram 加入 @chimemusic</string>
     <string name="toast_no_browser_tg">沒有相容的瀏覽器或 Telegram 應用程式可用</string>
     <string name="toast_no_browser">沒有可用的相容瀏覽器</string>
     <string name="toast_no_browser_plain">沒有可用的瀏覽器</string>

@@ -1099,10 +1099,10 @@
     <string name="set_discord_paused_title">הצג כאשר מושהה</string>
     <string name="set_discord_paused_on">מופעל • כרטיס מושהה נשאר עד 10 דקות</string>
     <string name="set_discord_paused_off">כבוי • הכרטיס מתנקה ברגע שתשהה</string>
-    <string name="set_tg_sub">הצטרף ל-@clashprojects בטלגרם</string>
+    <string name="set_tg_sub">הצטרף ל-@chimemusic בטלגרם</string>
     <string name="set_discord_support">תמיכה ב-Discord</string>
     <string name="set_discord_support_sub">הצטרף לקהילת Discord שלנו</string>
-    <string name="set_more_apps_sub">הצטרף ל-@MaterialYouApp בטלגרם</string>
+    <string name="set_more_apps_sub">הצטרף ל-@chimemusic בטלגרם</string>
     <string name="toast_no_browser_tg">אין דפדפן תואם או אפליקציית טלגרם זמינה</string>
     <string name="toast_no_browser">אין דפדפן תואם זמין</string>
     <string name="toast_no_browser_plain">אין דפדפן זמין</string>

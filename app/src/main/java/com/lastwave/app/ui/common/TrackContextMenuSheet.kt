@@ -479,7 +479,7 @@ fun TrackContextMenuSheet(
     capabilities: TrackMenuCapabilities,
     playableTrack: PlayableTrack? = null,
     onDismiss: () -> Unit,
-    playbackSourceLabel: String = "LastWave",
+    playbackSourceLabel: String = "ChimeMusic",
     onPlayInLastWave: (() -> Unit)? = null,
     onStartMix: ((trackName: String, artistName: String) -> Unit)? = null,
     onExploreGenre: ((genre: String) -> Unit)? = null,
@@ -518,7 +518,6 @@ fun TrackContextMenuSheet(
     val musicPlayer = LocalMusicPlayer.current
     val addToPlaylist = LocalAddToPlaylist.current
     var showDetailsSheet by remember { mutableStateOf(false) }
-    var showJamSheet by remember { mutableStateOf(false) }
     var showSyncedVideoDialog by remember { mutableStateOf(false) }
     val openSyncedVideo = {
         if (onWatchVideo != null) {
@@ -589,16 +588,6 @@ fun TrackContextMenuSheet(
             musicPlayer = musicPlayer,
             onDismiss = {
                 showSyncedVideoDialog = false
-                onDismiss()
-            },
-        )
-        return
-    }
-
-    if (showJamSheet) {
-        com.lastwave.app.ui.jam.LastWaveJamSheet(
-            onDismiss = {
-                showJamSheet = false
                 onDismiss()
             },
         )
@@ -740,7 +729,6 @@ fun TrackContextMenuSheet(
                 trackLinkViewModel = trackLinkViewModel,
                 exclusionViewModel = exclusionViewModel,
                 openDetails = { showDetailsSheet = true },
-                openJam = { showJamSheet = true },
                 openSyncedVideo = openSyncedVideo,
                 openTimer = { showTimerDialog = true },
             )
@@ -771,7 +759,6 @@ fun TrackContextMenuSheet(
                 trackLinkViewModel = trackLinkViewModel,
                 exclusionViewModel = exclusionViewModel,
                 openDetails = { showDetailsSheet = true },
-                openJam = { showJamSheet = true },
                 openSyncedVideo = openSyncedVideo,
                 openTimer = { showTimerDialog = true },
             )
@@ -807,7 +794,6 @@ private fun ColumnScope.RedesignedTrackMenuContent(
     trackLinkViewModel: TrackLinkViewModel,
     exclusionViewModel: RecommendationExclusionMenuViewModel,
     openDetails: () -> Unit,
-    openJam: () -> Unit,
     openSyncedVideo: () -> Unit,
     openTimer: () -> Unit,
 ) {
@@ -887,7 +873,6 @@ private fun ColumnScope.RedesignedTrackMenuContent(
                 }
                 QuickActionsRow(
                     enabled = !dismissing,
-                    onJam = openJam,
                     onPlayNext = { musicPlayer.playNext(playable); dismissMenu() },
                     onAddToPlaylist = { addToPlaylist(playable); dismissMenu() },
                 )
@@ -1104,7 +1089,6 @@ private fun ColumnScope.ClassicTrackMenuContent(
     trackLinkViewModel: TrackLinkViewModel,
     exclusionViewModel: RecommendationExclusionMenuViewModel,
     openDetails: () -> Unit,
-    openJam: () -> Unit,
     openSyncedVideo: () -> Unit,
     openTimer: () -> Unit,
 ) {
@@ -1131,7 +1115,6 @@ private fun ColumnScope.ClassicTrackMenuContent(
             }
             ClassicQuickActionsRow(
                 enabled = !dismissing,
-                onJam = openJam,
                 onPlayNext = { musicPlayer.playNext(playable); dismissMenu() },
                 onAddToPlaylist = { addToPlaylist(playable); dismissMenu() },
             )
@@ -1416,7 +1399,6 @@ private fun ClassicStartMixCard(enabled: Boolean = true, onClick: () -> Unit) {
 @Composable
 private fun ClassicQuickActionsRow(
     enabled: Boolean = true,
-    onJam: () -> Unit,
     onPlayNext: () -> Unit,
     onAddToPlaylist: () -> Unit,
 ) {
@@ -1424,7 +1406,6 @@ private fun ClassicQuickActionsRow(
         modifier = Modifier.fillMaxWidth(),
         horizontalArrangement = Arrangement.spacedBy(10.dp),
     ) {
-        ClassicQuickActionCard(Icons.Rounded.Group, stringResource(R.string.menu_quick_jam), Modifier.weight(1f), enabled, onJam)
         ClassicQuickActionCard(Icons.Rounded.QueuePlayNext, stringResource(R.string.menu_quick_play_next), Modifier.weight(1f), enabled, onPlayNext)
         ClassicQuickActionCard(Icons.Rounded.PlaylistAdd, stringResource(R.string.menu_quick_add_playlist), Modifier.weight(1f), enabled, onAddToPlaylist)
     }
@@ -1575,12 +1556,10 @@ private fun StartMixCard(enabled: Boolean, onClick: () -> Unit) {
 @Composable
 private fun QuickActionsRow(
     enabled: Boolean,
-    onJam: () -> Unit,
     onPlayNext: () -> Unit,
     onAddToPlaylist: () -> Unit,
 ) {
     Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        QuickActionCard(Icons.Rounded.Group, stringResource(R.string.menu_quick_jam), Modifier.weight(1f), enabled, onJam)
         QuickActionCard(Icons.Rounded.QueuePlayNext, stringResource(R.string.menu_quick_play_next), Modifier.weight(1f), enabled, onPlayNext)
         QuickActionCard(Icons.Rounded.PlaylistAdd, stringResource(R.string.menu_quick_add_playlist), Modifier.weight(1f), enabled, onAddToPlaylist)
     }

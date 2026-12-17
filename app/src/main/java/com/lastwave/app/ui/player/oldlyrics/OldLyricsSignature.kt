@@ -250,7 +250,7 @@ internal fun LyricsSignatureCard(
 }
 
 /**
- * "LastWave" with a soft artwork-coloured glow around the letters and a light
+ * "ChimeMusic" with a soft artwork-coloured glow around the letters and a light
  * sweep across them. The sweep is read in a draw lambda only, so it never
  * recomposes anything, and it stops with "remove animations" on.
  */

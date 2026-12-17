@@ -127,8 +127,8 @@
     <string name="pl_choose" formatted="false">"Vyberte jeden nebo více seznamů skladeb"</string>
     <string name="set_quality_hint" formatted="false">"Vyberte preferovanou kvalitu pro toto připojení"</string>
     <string name="player_choose_video" formatted="false">"Vybrat video"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"\@clashprojects na Telegram"</string>
-    <string name="profile_clashprojects_support" formatted="false">"Podpora lashprojektů"</string>
+    <string name="profile_chimemusic_on_telegram" formatted="false">"\@chimemusic na Telegram"</string>
+    <string name="profile_chimemusic_support" formatted="false">"Podpora lashprojektů"</string>
     <string name="player_close_video" formatted="false">"Zavřít video"</string>
     <string name="player_close_video_show_album_art" formatted="false">"Zavřít video, zobrazit obal alba"</string>
     <string name="profile_community_and_discussions" formatted="false">"Komunita &amp; diskuze"</string>
@@ -193,7 +193,7 @@
     <string name="set_india" formatted="false">"Jižní Afrika"</string>
     <string name="player_intensity" formatted="false">"Intenzita"</string>
     <string name="profile_join_support" formatted="false">"Připojit se k podpoře"</string>
-    <string name="set_sync_library_sub" formatted="false">"Udržujte svou YT Music v synchronizaci s LastWave"</string>
+    <string name="set_sync_library_sub" formatted="false">"Udržujte svou YT Music v synchronizaci s ChimeMusic"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm umožňuje pouze scrobbling přes podepsanou relaci a jediným způsobem, jak se dostat bez prohlížeče, je vaše heslo. Je odesláno jednou, přímo na Last.fm přes HTTPS a nikdy neuloženo."</string>
     <string name="set_sync_retry" formatted="false">"Poslední chyba - zkusí se znovu automaticky"</string>
@@ -335,7 +335,7 @@
     <string name="addon_active_connected">Aktivní a připojené</string>
     <string name="addon_active_connected_info">Aktivní a připojený • %1$s</string>
     <string name="lyrics_contribute">Přispějte k textům</string>
-    <string name="lyrics_contribute_on">Sdílejte synchronizované texty a kódy skladby, které aplikace našla s texty LastWave</string>
+    <string name="lyrics_contribute_on">Sdílejte synchronizované texty a kódy skladby, které aplikace našla s texty ChimeMusic</string>
     <string name="lyrics_contribute_off">Nic není sdíleno</string>
     <string name="jiosaavn_enabled_sub">Povoleno • nativní JioSaavn</string>
     <string name="jiosaavn_disabled_sub">Zakázáno • JioSaavn nebude použito</string>
@@ -350,7 +350,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; Místní data</string>
     <string name="stats_import_hint">Importujte vaše ListenBrainz naslouchá přímo do místních statistik.</string>
     <string name="stats_empty">Tvůj další poslech začíná příběh</string>
-    <string name="stats_empty_local">Přehrajte hudbu v LastWave, nebo uložte historii posluchače v Nastavení -&gt; Scrobblers -&gt; Poslouchat Brainz.</string>
+    <string name="stats_empty_local">Přehrajte hudbu v ChimeMusic, nebo uložte historii posluchače v Nastavení -&gt; Scrobblers -&gt; Poslouchat Brainz.</string>
     <string name="stats_empty_remote">V tomto rozsahu nejsou žádné datované posluchače. Zkuste celý čas nebo vyberte jiný zdroj.</string>
     <string name="stats_timeline">Časová osa poslechu</string>
     <string name="stats_bar_hint">Klepnutím na lištu zobrazíte její hodnotu</string>

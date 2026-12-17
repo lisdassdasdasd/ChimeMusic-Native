@@ -9,9 +9,9 @@
     <string name="wave_widget_strip_description">Pemutar sampul penuh dengan tombol suka, sebelumnya, putar, berikutnya, dan acak; ubah ukuran antara 3×1 dan 4×1</string>
     <string name="wave_widget_glass_name">\"ChimeMusic widget kaca · 2×2\"</string>
     <string name="wave_widget_glass_description">Pemutar kaca persegi tetap dengan warna sampul, progres, dan kontrol pemutaran</string>
-    <string name="wave_widget_circular_name">\"Lastwave berbentuk lingkaran · 2×2\"</string>
+    <string name="wave_widget_circular_name">\"ChimeMusic berbentuk lingkaran · 2×2\"</string>
     <string name="wave_widget_circular_description">Sampul lingkaran tetap dengan cincin gelombang serta kontrol sebelumnya, putar, dan berikutnya</string>
-    <string name="wave_widget_library_name">\"Lastwave Daftar Pustaka\"</string>
+    <string name="wave_widget_library_name">\"ChimeMusic Daftar Pustaka\"</string>
     <string name="wave_widget_library_description">Sedang diputar, empat lagu terbaru, dan akses cepat; ubah ukuran antara 3×2 dan 4×2</string>
     <string name="wave_widget_recently_played">\"Baru saja diputar\"</string>
     <string name="wave_widget_coming_next">\"Yang akan datang\"</string>
@@ -1097,10 +1097,10 @@
     <string name="set_discord_paused_title">Tampilkan Saat Dijeda</string>
     <string name="set_discord_paused_on">Aktif • kartu Dijeda tetap tampil hingga 10 menit</string>
     <string name="set_discord_paused_off">Nonaktif • kartu langsung hilang saat Anda menjeda</string>
-    <string name="set_tg_sub">Bergabunglah dengan @clashprojects di Telegram</string>
+    <string name="set_tg_sub">Bergabunglah dengan @chimemusic di Telegram</string>
     <string name="set_discord_support">Dukungan Perselisihan</string>
     <string name="set_discord_support_sub">Bergabunglah dengan komunitas Perselisihan kami</string>
-    <string name="set_more_apps_sub">Bergabunglah dengan @MaterialYouApp di Telegram</string>
+    <string name="set_more_apps_sub">Bergabunglah dengan @chimemusic di Telegram</string>
     <string name="toast_no_browser_tg">Tidak ada browser atau aplikasi Telegram yang kompatibel yang tersedia</string>
     <string name="toast_no_browser">Tidak ada browser yang kompatibel tersedia</string>
     <string name="toast_no_browser_plain">Tidak ada peramban yang tersedia</string>
